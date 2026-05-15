@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">PixelQuest</string>
+    <string name="title_activity_main">PixelQuest</string>
+    <string name="package_name">com.pixelquest.app</string>
+    <string name="custom_url_scheme">com.pixelquest.app</string>
+</resources>
